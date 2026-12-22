@@ -15,7 +15,7 @@ Aplikasi kuis interaktif berbasis Streamlit untuk membantu siswa berlatih soal d
 - Anggota 1:M.Jiddan Rojak-Analisis dan Perancang
 - Anggota 2:Khoirunnisa-Pengambangan Logika
 - Anggota 3:Siti Naelatul Y-Pengambangan Antarmuka dan Deploy
-- Anggota 4:Sabrina Nova A=Penguji dsn Dokumentasi
+- Anggota 4:Sabrina Nova A-Penguji dsn Dokumentasi
 
 ## Tautan Aplikasi
 (https://quizpy.streamlit.app/)
